@@ -1,9 +1,9 @@
 import React from 'react';
-import './App.css';
-import Header from './header';
-import destinations from './destinations';
-import Card from './Card';
-import Nav from './Nav';
+import './styling/App.css';
+import Header from './components/Header';
+import destinations from './components/destinations';
+import Card from './components/Card';
+import Nav from './components/Nav';
 import Accordian from './Accordians/Accordian';
 import { accordionData } from './Accordians/content';
 

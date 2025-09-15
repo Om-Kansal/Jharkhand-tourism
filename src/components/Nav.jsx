@@ -1,5 +1,5 @@
 import React from 'react'
-import  './Nav.css'
+import  '../styling/Nav.css'
 import { useState } from 'react';
 import { useEffect } from 'react';
 const Nav = () => {
