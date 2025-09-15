@@ -42,6 +42,7 @@ const Nav = () => {
 
     <nav className={`navbar ${scrolled ? 'scroll-up' : ''}`}>
         <div className="headings">
+          <img src="https://tourism.jharkhand.gov.in/app-assets/image/newlogo.png" alt="logo" />
             <h1 className="main-heading">Jharkhand</h1>
             <h3 className='sub-heading'>Experience The Real Nature</h3>
         </div>
