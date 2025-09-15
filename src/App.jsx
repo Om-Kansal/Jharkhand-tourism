@@ -24,7 +24,9 @@ function App() {
             <Card 
             image={destination.image}
             name={destination.name}
-            id={destination.id}/>
+            id={destination.id}
+            modelUrl={destination.modelUrl}
+            />
 
 
           ))}
