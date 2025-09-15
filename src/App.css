@@ -1,0 +1,188 @@
+/* Basic styling and background image for the body */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('./5.jpg');
+  background-size: auto;
+   /* background-repeat: no-repeat;
+
+  background-position: center;*/
+   /* This creates the parallax effect */
+
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+
+  color: #fff;
+}
+
+.App{
+  width: 100%;
+}
+
+/* Common button styling */
+.btn {
+  width: 175px;
+  background-color: #007BFF;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* Hero Section */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  /*background: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay */
+}
+
+.hero-section h1 {
+  font-size: 7em;
+    margin-bottom: 20px;
+    color: black;
+    font-style: italic;
+    font-family: none;
+}
+.hero-section h3 {
+  font-size: 25px;
+    margin-bottom: 20px;
+    color: black;
+    font-style: italic;
+    font-family: none;
+}
+
+
+
+/* Destination Cards Section */
+.destination-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+justify-content: center;
+  background-color: #fff;
+  color: #333;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2.5em;
+  margin-bottom: 30px;
+}
+
+.cards-container {
+    
+    
+    width: 90%;
+    align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 45px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f4f4;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-20px); /* Moves the card up by 5px */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Makes the shadow larger and darker */
+}
+
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 15px 0 10px;
+}
+
+.card-buttons {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 15px;
+}
+
+.accordian{
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Review Form Section */
+.review-section {
+  background-color: #222;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+  gap: 15px;
+}
+
+.review-form label {
+  font-weight: bold;
+}
+
+.review-form input,
+.review-form textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  background-color: #444;
+  color: #fff;
+}
+
+.review-form textarea {
+  resize: vertical;
+}
+
+.review-form .btn {
+  align-self: flex-start;
+  margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2.5em;
+  }
+}
